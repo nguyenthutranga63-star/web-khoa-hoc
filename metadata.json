@@ -1,0 +1,9 @@
+
+{
+  "name": "EduPro Management System",
+  "description": "A comprehensive Education Management System for managing courses, classes, students, and instructors with distinct Admin and Student portals.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
